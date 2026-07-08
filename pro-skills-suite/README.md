@@ -51,7 +51,7 @@
 ### 🎬 Layer 4 — Media: Video/Audio Production (6 ตัว)
 | Skill | หน้าที่ | ใช้เมื่อ |
 |---|---|---|
-| `pro-video-editing` | EDL-first editing, ffmpeg, B-roll (รวม context-aware), beat-sync, asset management | ตัด/รวม/resize วิดีโอ, ใส่ B-roll, เตรียมไฟล์ลง TikTok/Reels/YouTube |
+| `pro-video-editing` | EDL-first editing, ffmpeg, B-roll (รวม context-aware), beat-sync, asset management, แก้ project file ของ NLE โดยตรง (เช่น CapCut draft_content.json) พร้อมกฎกันไฟล์พังจาก schema drift | ตัด/รวม/resize วิดีโอ, ใส่ B-roll, เตรียมไฟล์ลง TikTok/Reels/YouTube, สั่งแก้ไทม์ไลน์ CapCut ผ่านไฟล์ draft โดยตรง |
 | `pro-audio-post` | cleanup (noise/hum/echo/wind/click), voice chain, ตัด dead air/เอ่อ/หายใจ, ducking, loudness | เสียงพากย์/อัดไม่ดี, ต้อง balance เพลงกับเสียงพูด |
 | `pro-subtitle-captioning` | Whisper/whisperX, timing rules ภาษาไทย, karaoke/word-highlight (ASS), แปลหลายภาษา | ทำซับ/แคปชั่น, transcribe พร้อม timestamp, แปลซับ |
 | `pro-color-motion` | correction→grading, WB/exposure/LUT, lower thirds, motion principles, Thai text rendering | ภาพเหลือง/มืด/ซีด, ใส่ look/LUT, ทำ title/lower-third/animation |
