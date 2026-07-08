@@ -1,4 +1,4 @@
-# Pro Skills Suite — คู่มือชุด Skill ทั้งหมด (37 ตัว)
+# Pro Skills Suite — คู่มือชุด Skill ทั้งหมด (32 ตัว)
 
 ชุด skill สำหรับยกระดับคุณภาพงานของ Claude (ทุกรุ่น รวมถึง Opus 4.8, Fable 5 และโมเดล local เช่น Qwen ใน pipeline) โดย encode วินัยการทำงาน, decision frameworks, defaults ที่เลือกมาแล้ว และ pitfalls ที่เจอบ่อย — ปรับให้เข้ากับบริบทธุรกิจไทย
 
@@ -58,20 +58,19 @@
 | `pro-video-storytelling` | Hook/Build-up/Climax/CTA, retention pacing, script NLP, repurposing ยาว→สั้น | วางโครงสร้าง/เขียนสคริปต์วิดีโอ, ทำไมคนดูหลุดกลางคลิป |
 | `pro-media-ai-pipeline` | detection stack (scene/face/speaker/silence/emotion/highlight/object/OCR), speech AI, สถาปัตยกรรม AI editor | สร้างฟีเจอร์ตัดคลิปอัตโนมัติ/auto-highlight/auto-reframe |
 
-### 🧩 Layer 5 — Psychology & Persuasion: ทำไมคนตัดสินใจแบบนั้น (6 ตัว)
+### 🧩 Layer 5 — Psychology & Persuasion: ทำไมคนตัดสินใจแบบนั้น (1 ตัว)
 | Skill | หน้าที่ | ใช้เมื่อ |
 |---|---|---|
-| `cognitive-biases` | จับ bias ในการตัดสินใจ/แผน/estimate แล้วแย้งแบบ devil's-advocate | รีวิวแผน/ข้อเสนอหา blind spot, ประเมิน timeline/งบ, สงสัยว่าตัดสินใจถูกไหม |
-| `nudge-theory` | ออกแบบ choice architecture — default, ลำดับตัวเลือก, opt-in/opt-out — โดยไม่ลิดรอนสิทธิ์เลือก | ออกแบบฟอร์ม, หน้าเลือกแพ็กเกจ, ตั้งค่า default, อยากให้คนเลือกตัวเลือกหนึ่งเป็นพิเศษ |
-| `behavioral-design` | ออกแบบฟีเจอร์/ผลิตภัณฑ์ให้เกิดพฤติกรรม (Fogg, Hooked, EAST, habit loop) | user ไม่กลับมาใช้, onboarding คนหลุด, อยากเพิ่ม retention/engagement |
-| `behavioral-finance` | จิตวิทยาเงิน — กลัวขาดทุน, present bias, พฤติกรรมการออม/ลงทุน/ซื้อประกัน | ลูกค้าลังเลเรื่องเงิน, วางแผนการเงิน, ออกแบบ feature กระตุ้นให้คนออม/ลงทุน |
-| `sales-psychology` | ศาสตร์การโน้มน้าวใจในสถานการณ์ขายจริง (ไม่ใช่แค่สคริปต์) | เข้าใจกลไกว่าทำไมลูกค้าไม่ซื้อ/ดีลติดขัดแม้ตามสคริปต์แล้ว |
-| `ai-human-behavior` | จิตวิทยา human-AI interaction — ความเชื่อใจ, การยอมรับ, UX ของ AI | ออกแบบ chatbot/agent, user ไม่เชื่อ AI, พนักงานไม่ยอมใช้ AI, กลัว AI แย่งงาน |
+| `psychology-expert` | จิตวิทยาประยุกต์รวมทุกศาสตร์ในตัวเดียว — ขาย/ผู้บริโภค/ตั้งราคา, เจรจาต่อรอง, จิตวิทยาการเงิน, behavioral design (Fogg/Hooked), UX & AI-human trust, dark patterns, จิตวิทยาองค์กร/ภาวะผู้นำ, การเปลี่ยนแปลงองค์กร, cognitive biases, nudge theory, gamification, storytelling — มี mode (Practitioner/End-user/Educator) และ ethical guardrail ในตัว | คำถามใดๆ ว่า "ทำไมคนถึงตัดสินใจ/ซื้อ/เชื่อใจ/ต่อต้าน/เปลี่ยนแปลง" แม้ไม่มีคำว่า "จิตวิทยา" — เลือก reference file ให้เองตามเคส |
+
+> เดิมชั้นนี้เป็น 6 skill แยก (cognitive-biases, nudge-theory, behavioral-design, behavioral-finance, sales-psychology, ai-human-behavior) — ถูกแทนที่ด้วย `psychology-expert` ตัวเดียวที่ครอบคลุมกว่าเดิมและมี guardrail จริยธรรมในตัว (ดูหัวข้อ "ที่มาของชุดนี้" ด้านล่าง)
 
 ### 🏢 Layer 6 — Vertical Playbook: จำลองทีมงานเฉพาะธุรกิจ (1 ตัว)
 | Skill | หน้าที่ | ใช้เมื่อ |
 |---|---|---|
-| `ai-consulting-firm` | จำลองทีมที่ปรึกษาประกัน/การเงิน/ขาย/เทคโนโลยี/คอนเทนต์ครบวงจร (5 role: Chief Financial Planner, Chief Insurance Strategist, Sales Strategy Architect, Business & AI Systems Architect, Content & Education Advisor) เจาะตลาดไทย | ทำงานให้ธุรกิจประกัน/การเงินไทยโดยตรง หรือมีคนเรียก role ข้างต้นตรงๆ — โหลดตัวนี้ตัวเดียวพอ ไม่ต้องประกอบ skill ทั่วไปเอง |
+| `senior-consultant` | จำลองทีมที่ปรึกษาการเงิน/ประกันไทยครบวงจร — วางแผนการเงินสไตล์ CFP, วิเคราะห์ความจำเป็นประกัน (HLV/DIME/FNA) ด้วยสคริปต์คำนวณจริง, sales methodology (SPIN/Challenger), การตลาดดิจิทัล, ออกแบบระบบ AI — มี Advisor Mode/Client Mode, workflow บังคับ 8 ขั้น, กรอบ Data Confidence 🟢🟡🔴 | งานวางแผนการเงิน/ประกัน/วิเคราะห์เคสลูกค้า/สคริปต์ขายของธุรกิจไทยโดยตรง — โหลดตัวนี้ตัวเดียวพอ |
+
+> เดิมชั้นนี้คือ `ai-consulting-firm` — ถูกแทนที่ด้วย `senior-consultant` ที่ domain เดียวกันแต่มีสคริปต์คำนวณจริง (financial_calc.py, retirement_projection.py) และเทมเพลตรายงานที่ ai-consulting-firm ไม่มี
 
 ---
 
@@ -81,13 +80,14 @@
 
 | ถ้าโจทย์คือ... | ใช้ตัวนี้ | ไม่ใช่ตัวนี้ |
 |---|---|---|
-| กำลังจะรีวิว/แย้งแผนหรือการตัดสินใจที่มีอยู่แล้ว | `cognitive-biases` | `pro-analysis-planning` (นั่นคือตัวสร้างแผน ไม่ใช่ตัวแย้ง) |
-| ต้องคุยตามงาน/ปิดดีลจริง | `pro-sales-outreach` | `sales-psychology` (เสริมเมื่อดีลติดขัดจริงๆ เท่านั้น) |
-| ลูกค้ากลัวขาดทุน/ลังเลเรื่องเงิน | `behavioral-finance` | `pro-business-advisor` (นั่นคือเลขของเรา ไม่ใช่จิตวิทยาลูกค้า) |
-| user ไม่กลับมาใช้ฟีเจอร์/แอป | `behavioral-design` | `pro-marketing-planner` (นั่นคือการหาลูกค้าใหม่ ไม่ใช่พฤติกรรมในระบบ) |
-| ออกแบบ default/ลำดับตัวเลือกในฟอร์มหรือหน้าราคา | `nudge-theory` | `pro-document-crafting` (นั่นคือจัดรูปแบบเอกสาร ไม่ใช่ตัดสินใจเรื่อง default) |
-| chatbot/agent ที่ user ไม่เชื่อหรือไม่ยอมใช้ | `ai-human-behavior` | `pro-ai-agent-architecture` (นั่นคือกลไกเบื้องหลัง ไม่ใช่ความเชื่อใจของ user) — งานใหญ่มักต้องใช้คู่กัน |
-| งานประกัน/การเงินไทยที่มีหลายมิติในตัวเดียว | `ai-consulting-firm` | ประกอบ business-advisor + sales-outreach + document-crafting + behavioral-finance เอง (ซ้ำซ้อนและเปลืองงบ token) |
+| กำลังจะรีวิว/แย้งแผนหรือการตัดสินใจที่มีอยู่แล้ว | `psychology-expert` (มุม cognitive-biases) | `pro-analysis-planning` (นั่นคือตัวสร้างแผน ไม่ใช่ตัวแย้ง) |
+| ต้องคุยตามงาน/ปิดดีลจริง | `pro-sales-outreach` | `psychology-expert` (เสริมเมื่อดีลติดขัดจริงๆ เท่านั้น) |
+| ลูกค้ากลัวขาดทุน/ลังเลเรื่องเงิน | `psychology-expert` (มุม financial-psychology) | `pro-business-advisor` (นั่นคือเลขของเรา ไม่ใช่จิตวิทยาลูกค้า) |
+| user ไม่กลับมาใช้ฟีเจอร์/แอป | `psychology-expert` (มุม behavioral-design) | `pro-marketing-planner` (นั่นคือการหาลูกค้าใหม่ ไม่ใช่พฤติกรรมในระบบ) |
+| ออกแบบ default/ลำดับตัวเลือกในฟอร์มหรือหน้าราคา | `psychology-expert` (มุม nudge/emerging) | `pro-document-crafting` (นั่นคือจัดรูปแบบเอกสาร ไม่ใช่ตัดสินใจเรื่อง default) |
+| chatbot/agent ที่ user ไม่เชื่อหรือไม่ยอมใช้ | `psychology-expert` (มุม tech-design) | `pro-ai-agent-architecture` (นั่นคือกลไกเบื้องหลัง ไม่ใช่ความเชื่อใจของ user) — งานใหญ่มักต้องใช้คู่กัน |
+| งานประกัน/การเงินไทยที่มีหลายมิติในตัวเดียว | `senior-consultant` | ประกอบ business-advisor + sales-outreach + document-crafting เอง (ซ้ำซ้อนและเปลืองงบ token) |
+| เคสประกัน/การเงินที่ลูกค้าลังเลเชิงจิตวิทยาลึกๆ | `senior-consultant` + `psychology-expert` คู่กัน (คู่เดียวในชุดที่ตั้งใจให้โหลดพร้อมกัน) | ใช้ senior-consultant อย่างเดียวถ้าแค่วิเคราะห์เคสปกติ — เพิ่ม psychology-expert เฉพาะเมื่อต้องเจาะจิตวิทยาจริงๆ |
 
 รายละเอียดกฎตัดสินแบบเต็ม + สูตรผสมทุก task shape อยู่ใน `pro-skill-router` (Layer 0) — โหลดตัวนั้นก่อนเสมอเมื่อไม่แน่ใจ
 
@@ -105,7 +105,7 @@
 2. **แนะนำเพิ่ม:** ก๊อป catalog + recipe table จาก `pro-skill-router` ไปวางใน `CLAUDE.md` ด้วย — เป็นที่เดียวที่การันตีว่าแผนที่อยู่ใน context ตั้งแต่ต้น
 
 ### Agent pipeline (SDLC Office / LangGraph)
-**อย่าให้ agent เลือกเองจาก 37 ตัว** — assign แบบ fix ใน config ต่อ role:
+**อย่าให้ agent เลือกเองจาก 32 ตัว** — assign แบบ fix ใน config ต่อ role:
 
 | Agent | Skills |
 |---|---|
@@ -114,11 +114,11 @@
 | DEV | coding-workflow, context-economy (+ technical skill ตาม work order) |
 | QA | coding-workflow, security-performance |
 | DevOps | docker-cicd, cloud-deployment, monitoring-observability |
-| Sales / CRM | sales-outreach (+ sales-psychology เฉพาะดีลที่ติดขัดจริง) |
-| Growth / Product | behavioral-design, nudge-theory |
+| Sales / CRM | sales-outreach (+ psychology-expert เฉพาะดีลที่ติดขัดจริง) |
+| Growth / Product | psychology-expert |
 | ทุก agent ที่รันยาว | + hard-task-execution |
-| ตอนออกแบบ orchestrator เอง | ai-agent-architecture (+ ai-human-behavior ถ้าเจอ end user) |
-| ที่ปรึกษาประกัน/การเงินไทย | ai-consulting-firm อย่างเดียว |
+| ตอนออกแบบ orchestrator เอง | ai-agent-architecture (+ psychology-expert ถ้าเจอ end user) |
+| ที่ปรึกษาประกัน/การเงินไทย | senior-consultant (+ psychology-expert เมื่อเคส escalate) |
 
 วิธี inject: อ่านเนื้อ SKILL.md ต่อท้าย system prompt ของ agent นั้นๆ หรือใช้กลไก skill loading ของ framework ที่ใช้
 
@@ -127,11 +127,12 @@
 ## กฎการใช้งาน (สรุปจาก pro-skill-router)
 
 1. **งาน trivial → โหลดศูนย์ตัว** ตอบเลย
-2. **Budget: 1 meta + 1-2 domain, เพดาน 4 ตัวต่องาน** — ต้องการตัวที่ 5 = งานควรแตกเป็นเฟส แล้วโหลดต่อเฟส (ยกเว้น `ai-consulting-firm` ที่นับเป็น 1 การโหลดจบในตัว ไม่ต้องพ่วงตัวอื่น)
+2. **Budget: 1 meta + 1-2 domain, เพดาน 4 ตัวต่องาน** — ต้องการตัวที่ 5 = งานควรแตกเป็นเฟส แล้วโหลดต่อเฟส (ยกเว้น `senior-consultant` ที่นับเป็น 1 การโหลดจบในตัว จับคู่ได้กับ `psychology-expert` เท่านั้น)
 3. **โหลดตัวที่เป็นเจ้าของ "การตัดสินใจตอนนี้"** ไม่ใช่ทุกชั้นที่ระบบแตะ — แต่ละ skill มี cross-reference ชี้ตัวถัดไปเมื่อถึงขั้นตอนนั้น
 4. **คู่ที่ห้ามชน:** work-quality ⛔ hard-task-execution / ดีลรายตัว → sales, แคมเปญ → marketing, ลูกค้าเดิม → customer-comms
-5. **คู่ที่มักสับสน (ดูตารางด้านบน):** cognitive-biases ↔ analysis-planning, sales-psychology ↔ sales-outreach, behavioral-finance ↔ business-advisor, behavioral-design ↔ marketing-planner, nudge-theory ↔ document-crafting, ai-human-behavior ↔ ai-agent-architecture
-6. Skill ที่ trigger ผิดบ่อย → แก้ที่ description ไม่ใช่เนื้อหา
+5. **คู่ที่มักสับสน (ดูตารางด้านบน):** psychology-expert ↔ analysis-planning, psychology-expert ↔ sales-outreach, psychology-expert ↔ business-advisor, psychology-expert ↔ marketing-planner, psychology-expert ↔ document-crafting, psychology-expert ↔ ai-agent-architecture
+6. **คู่เดียวที่ตั้งใจให้โหลดพร้อมกัน:** `senior-consultant` + `psychology-expert` (workflow/ตัวเลข + จิตวิทยาเชิงลึก) สำหรับเคสประกัน/การเงินที่ซับซ้อน
+7. Skill ที่ trigger ผิดบ่อย → แก้ที่ description ไม่ใช่เนื้อหา
 
 ---
 
@@ -145,8 +146,8 @@
 6. เพิ่ม 10 technical skills ตาม grouping ที่คุณกำหนด
 7. เพิ่ม `pro-skill-router` — เพราะที่ 23+ ตัว ความเสี่ยงหลักคือเลือกผิด/โหลดเกิน ไม่ใช่ความรู้ไม่พอ
 8. เพิ่ม 6 media skills (video/audio production)
-9. พบว่าไฟล์ .skill ชุดเดียวกันถูกก๊อปกระจายอยู่หลายโฟลเดอร์ (business/, Sass/, context/, ไฟล์หลวมใน VDO/ และ root, backup เก่าใน files-skill-วิธีใช้งาน/) — รวมเป็นแหล่งเดียวที่ `pro-skills-suite/` แล้วลบสำเนาซ้ำทั้งหมด
-10. เพิ่ม **Layer 5 — จิตวิทยา/การโน้มน้าวใจ** (6 skills จากโฟลเดอร์ Sales Psychology เดิม) และ **Layer 6 — Vertical Playbook** (`ai-consulting-firm`) เข้าชุด พร้อมอัปเดต router ให้ครอบคลุมทั้ง 37 skill และเพิ่มกฎแยกความสับสนระหว่าง skill ที่ดูซ้อนกัน
+9. พบว่าไฟล์ .skill ชุดเดียวกันถูกก๊อปกระจายอยู่หลายโฟลเดอร์ (business/, Sass/, context/, ไฟล์หลวมใน VDO/ และ root, backup เก่าใน files-skill-วิธีใช้งาน/) — รวมเป็นแหล่งเดียวที่ `pro-skills-suite/` แล้วลบสำเนาซ้ำทั้งหมด และเพิ่ม Layer 5 (6 psychology skills จากโฟลเดอร์ Sales Psychology เดิม) + Layer 6 (`ai-consulting-firm`) เข้าชุดเป็นครั้งแรก รวมเป็น 37 skill
+10. คุณเพิ่ม `psychology-expert.skill` และ `senior-consultant.skill` เข้ามาใหม่ — ตรวจแล้วพบว่าเป็นเวอร์ชันที่ครอบคลุมและมีคุณภาพกว่าของเดิม: `psychology-expert` รวม 6 skill ใน Layer 5 เดิมเป็นตัวเดียว (พร้อม mode + ethical guardrail), `senior-consultant` แทนที่ `ai-consulting-firm` ด้วยสคริปต์คำนวณจริงและเทมเพลตรายงาน — จึงแทนที่ของเดิมทั้ง 7 ไฟล์ (6+1) ด้วย 2 ไฟล์นี้ เหลือรวม **32 skill** และอัปเดต router ให้มีกฎจับคู่ psychology-expert × senior-consultant โดยเฉพาะ
 
 ---
 
@@ -155,5 +156,6 @@
 - เจอ skill trigger ผิดหรือไม่ trigger → ปรับ description ให้ pushy ขึ้นหรือแคบลง (description คือกลไก trigger หลัก)
 - เนื้อหาเทคนิคมีวันหมดอายุ (ราคา cloud, ชื่อบริการ, กฎภาษี) → รีวิวทุก 6-12 เดือน
 - ทุกไฟล์เป็น Markdown แก้ได้เอง; แก้แล้ว zip ใหม่ (โฟลเดอร์ชื่อ skill ครอบ `SKILL.md` แล้ว `zip -r ชื่อ-skill.skill ชื่อ-skill/`)
-- ไฟล์ .skill = zip ที่มี `<ชื่อ-skill>/SKILL.md` อยู่ข้างใน เปิดดู/แก้ได้ทุกเมื่อ
+- ไฟล์ .skill = zip ที่มี `<ชื่อ-skill>/SKILL.md` (และ references/scripts/assets ถ้ามี) อยู่ข้างใน เปิดดู/แก้ได้ทุกเมื่อ
 - **อย่าก๊อปไฟล์ .skill ไปวางไว้หลายโฟลเดอร์อีก** — ถ้าต้องการจัดกลุ่มสำหรับดูงาน ให้ทำ shortcut/symlink หรือลิงก์ในเอกสารแทนการก๊อปจริง เพื่อไม่ให้เกิดปัญหาไฟล์ซ้ำแบบที่เจอรอบนี้อีก
+- ถ้ามีไฟล์ .skill ใหม่โผล่มาแทนที่ของเดิม (เช่นรอบนี้) → เทียบเนื้อหาก่อนเสมอว่าเป็น superset จริงหรือแค่คนละมุม ถ้าเป็น superset ให้แทนที่และลบของเก่า ถ้าคนละมุมให้เก็บทั้งคู่แล้วเพิ่มกฎแยกใน router
