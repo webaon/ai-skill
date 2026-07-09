@@ -1,4 +1,4 @@
-# Pro Skills Suite — คู่มือชุด Skill ทั้งหมด (32 ตัว)
+# Pro Skills Suite — คู่มือชุด Skill ทั้งหมด (34 ตัว)
 
 ชุด skill สำหรับยกระดับคุณภาพงานของ Claude (ทุกรุ่น รวมถึง Opus 4.8, Fable 5 และโมเดล local เช่น Qwen ใน pipeline) โดย encode วินัยการทำงาน, decision frameworks, defaults ที่เลือกมาแล้ว และ pitfalls ที่เจอบ่อย — ปรับให้เข้ากับบริบทธุรกิจไทย
 
@@ -34,7 +34,7 @@
 | `pro-customer-comms` | ตอบลูกค้า, แจ้งข่าวร้าย, รับมือลูกค้าโกรธ, ระดับภาษาไทย | ต้องตอบลูกค้าเดิม (แม้แค่ข้อความเดียว) |
 | `pro-sales-outreach` | cold outreach, discovery, objection handling, วินัย follow-up | ต้องปิดดีลใหม่, ตาม follow-up, ตอบ "แพงไป/ขอคิดดูก่อน" |
 
-### ⚙️ Layer 3 — Technical: การตัดสินใจเชิงเทคนิค (10 ตัว)
+### ⚙️ Layer 3 — Technical: การตัดสินใจเชิงเทคนิค (11 ตัว)
 | Skill | หน้าที่ | ใช้เมื่อ |
 |---|---|---|
 | `pro-system-architecture` | ออกแบบระบบ, service boundaries, API, ลำดับการ scale จากถูกไปแพง | ออกแบบระบบใหม่, รีวิว architecture เดิม |
@@ -47,8 +47,9 @@
 | `pro-event-driven-queue` | queue/broker, idempotency, outbox pattern, DLQ | งานควรแยกไป background job/queue, message หาย/ซ้ำ |
 | `pro-monitoring-observability` | structured logs, correlation ID, alerting แบบ symptom-based | ตั้ง monitoring/alert, "ระบบล่มไม่รู้ตัว/ช้าไม่รู้สาเหตุ" |
 | `pro-security-performance` | OWASP shortlist (เน้น IDOR), profile-ก่อน-optimize, caching | ตรวจช่องโหว่, รับมือเหตุการณ์ความปลอดภัย, endpoint ช้า |
+| `pro-desktop-packaging` | เลือก shell (Electron/Tauri), sign+notarize บน macOS, sign+MSI/Inno/NSIS บน Windows, auto-update, CI build matrix | ทำตัวติดตั้งคลิกเดียว macOS/Windows, เจอ Gatekeeper/SmartScreen เตือน, ตั้ง auto-update |
 
-### 🎬 Layer 4 — Media: Video/Audio Production (6 ตัว)
+### 🎬 Layer 4 — Media: Video/Audio Production (7 ตัว)
 | Skill | หน้าที่ | ใช้เมื่อ |
 |---|---|---|
 | `pro-video-editing` | EDL-first editing, ffmpeg, B-roll (รวม context-aware), beat-sync, asset management, แก้ project file ของ NLE โดยตรง (เช่น CapCut draft_content.json) พร้อมกฎกันไฟล์พังจาก schema drift | ตัด/รวม/resize วิดีโอ, ใส่ B-roll, เตรียมไฟล์ลง TikTok/Reels/YouTube, สั่งแก้ไทม์ไลน์ CapCut ผ่านไฟล์ draft โดยตรง |
@@ -57,6 +58,7 @@
 | `pro-color-motion` | correction→grading, WB/exposure/LUT, lower thirds, motion principles, Thai text rendering | ภาพเหลือง/มืด/ซีด, ใส่ look/LUT, ทำ title/lower-third/animation |
 | `pro-video-storytelling` | Hook/Build-up/Climax/CTA, retention pacing, script NLP, repurposing ยาว→สั้น | วางโครงสร้าง/เขียนสคริปต์วิดีโอ, ทำไมคนดูหลุดกลางคลิป |
 | `pro-media-ai-pipeline` | detection stack (scene/face/speaker/silence/emotion/highlight/object/OCR), speech AI, สถาปัตยกรรม AI editor | สร้างฟีเจอร์ตัดคลิปอัตโนมัติ/auto-highlight/auto-reframe |
+| `pro-premiere-panel` | สร้าง panel/extension ใน Premiere Pro (CEP/UXP, ExtendScript, ppro/QE DOM), ปุ่มสั่งตัด/caption/resize/transition/export ที่คุมแอปที่รันอยู่จริง | สร้าง panel แบบ ii23-pr, ปุ่มใน Premiere ที่สั่งตัดต่อ, ดีบัก ExtendScript/CEP |
 
 ### 🧩 Layer 5 — Psychology & Persuasion: ทำไมคนตัดสินใจแบบนั้น (1 ตัว)
 | Skill | หน้าที่ | ใช้เมื่อ |
@@ -88,6 +90,8 @@
 | chatbot/agent ที่ user ไม่เชื่อหรือไม่ยอมใช้ | `psychology-expert` (มุม tech-design) | `pro-ai-agent-architecture` (นั่นคือกลไกเบื้องหลัง ไม่ใช่ความเชื่อใจของ user) — งานใหญ่มักต้องใช้คู่กัน |
 | งานประกัน/การเงินไทยที่มีหลายมิติในตัวเดียว | `senior-consultant` | ประกอบ business-advisor + sales-outreach + document-crafting เอง (ซ้ำซ้อนและเปลืองงบ token) |
 | เคสประกัน/การเงินที่ลูกค้าลังเลเชิงจิตวิทยาลึกๆ | `senior-consultant` + `psychology-expert` คู่กัน (คู่เดียวในชุดที่ตั้งใจให้โหลดพร้อมกัน) | ใช้ senior-consultant อย่างเดียวถ้าแค่วิเคราะห์เคสปกติ — เพิ่ม psychology-expert เฉพาะเมื่อต้องเจาะจิตวิทยาจริงๆ |
+| สร้าง panel/ปุ่มใน Premiere Pro ที่คุมแอปที่รันอยู่ | `pro-premiere-panel` | `pro-video-editing` (นั่นคือประมวลผลไฟล์นอกแอป ไม่ใช่คุมแอปที่รันอยู่จริง) |
+| ทำตัวติดตั้งคลิกเดียวส่งให้ลูกค้า/ผู้ใช้ | `pro-desktop-packaging` | `pro-docker-cicd`/`pro-cloud-deployment` (นั่นคือ server/container ไม่ใช่เครื่องผู้ใช้) |
 
 รายละเอียดกฎตัดสินแบบเต็ม + สูตรผสมทุก task shape อยู่ใน `pro-skill-router` (Layer 0) — โหลดตัวนั้นก่อนเสมอเมื่อไม่แน่ใจ
 
@@ -105,7 +109,7 @@
 2. **แนะนำเพิ่ม:** ก๊อป catalog + recipe table จาก `pro-skill-router` ไปวางใน `CLAUDE.md` ด้วย — เป็นที่เดียวที่การันตีว่าแผนที่อยู่ใน context ตั้งแต่ต้น
 
 ### Agent pipeline (SDLC Office / LangGraph)
-**อย่าให้ agent เลือกเองจาก 32 ตัว** — assign แบบ fix ใน config ต่อ role:
+**อย่าให้ agent เลือกเองจาก 34 ตัว** — assign แบบ fix ใน config ต่อ role:
 
 | Agent | Skills |
 |---|---|
@@ -114,6 +118,8 @@
 | DEV | coding-workflow, context-economy (+ technical skill ตาม work order) |
 | QA | coding-workflow, security-performance |
 | DevOps | docker-cicd, cloud-deployment, monitoring-observability |
+| Release / Packaging | desktop-packaging |
+| Editing-tool builder | premiere-panel (+ video-editing สำหรับ judgment เรื่องตัดต่อร่วมกัน) |
 | Sales / CRM | sales-outreach (+ psychology-expert เฉพาะดีลที่ติดขัดจริง) |
 | Growth / Product | psychology-expert |
 | ทุก agent ที่รันยาว | + hard-task-execution |
@@ -147,7 +153,9 @@
 7. เพิ่ม `pro-skill-router` — เพราะที่ 23+ ตัว ความเสี่ยงหลักคือเลือกผิด/โหลดเกิน ไม่ใช่ความรู้ไม่พอ
 8. เพิ่ม 6 media skills (video/audio production)
 9. พบว่าไฟล์ .skill ชุดเดียวกันถูกก๊อปกระจายอยู่หลายโฟลเดอร์ (business/, Sass/, context/, ไฟล์หลวมใน VDO/ และ root, backup เก่าใน files-skill-วิธีใช้งาน/) — รวมเป็นแหล่งเดียวที่ `pro-skills-suite/` แล้วลบสำเนาซ้ำทั้งหมด และเพิ่ม Layer 5 (6 psychology skills จากโฟลเดอร์ Sales Psychology เดิม) + Layer 6 (`ai-consulting-firm`) เข้าชุดเป็นครั้งแรก รวมเป็น 37 skill
-10. คุณเพิ่ม `psychology-expert.skill` และ `senior-consultant.skill` เข้ามาใหม่ — ตรวจแล้วพบว่าเป็นเวอร์ชันที่ครอบคลุมและมีคุณภาพกว่าของเดิม: `psychology-expert` รวม 6 skill ใน Layer 5 เดิมเป็นตัวเดียว (พร้อม mode + ethical guardrail), `senior-consultant` แทนที่ `ai-consulting-firm` ด้วยสคริปต์คำนวณจริงและเทมเพลตรายงาน — จึงแทนที่ของเดิมทั้ง 7 ไฟล์ (6+1) ด้วย 2 ไฟล์นี้ เหลือรวม **32 skill** และอัปเดต router ให้มีกฎจับคู่ psychology-expert × senior-consultant โดยเฉพาะ
+10. คุณเพิ่ม `psychology-expert.skill` และ `senior-consultant.skill` เข้ามาใหม่ — ตรวจแล้วพบว่าเป็นเวอร์ชันที่ครอบคลุมและมีคุณภาพกว่าของเดิม: `psychology-expert` รวม 6 skill ใน Layer 5 เดิมเป็นตัวเดียว (พร้อม mode + ethical guardrail), `senior-consultant` แทนที่ `ai-consulting-firm` ด้วยสคริปต์คำนวณจริงและเทมเพลตรายงาน — จึงแทนที่ของเดิมทั้ง 7 ไฟล์ (6+1) ด้วย 2 ไฟล์นี้ เหลือรวม 32 skill และอัปเดต router ให้มีกฎจับคู่ psychology-expert × senior-consultant โดยเฉพาะ
+11. มีคนถามว่า Claude คุม CapCut ได้ไหม (แก้ `draft_content.json` ตรงๆ) — เพิ่ม section ใหม่ใน `pro-video-editing` ครอบคลุมเทคนิคนี้พร้อมกฎกันไฟล์พังจาก schema drift (backup ก่อนเขียนทุกครั้ง, ห้ามเชื่อ schema จากความจำ, verify จริงคือเปิดแอปเท่านั้น)
+12. เทียบกับ product จริง ("Edit Kit CapCut + Premiere Pro") พบ 2 ช่องว่างที่เป็นคนละ technical domain ไปเลย — เพิ่ม **`pro-premiere-panel`** (Layer 4: Adobe Premiere Pro panel/extension development, CEP/UXP, ExtendScript, ppro/QE DOM) และ **`pro-desktop-packaging`** (Layer 3: cross-platform installer, macOS notarization, Windows code signing, auto-update) รวมเป็น **34 skill**
 
 ---
 
